@@ -9,6 +9,14 @@ which to pick (`docs/WORKING-PREFERENCES.md`). Released work is in
 before v0.9 are in [HISTORY.md](HISTORY.md), which other docs cite by its old
 item numbers.
 
+**TickTick mirrors this file** (Kevin, 2026-11-22): he reads the board there
+more easily than in GitHub. Each open item gets a task under the
+"kwpledger/meal-planner Backlog" super task in TickTick's *Coding, Apps, and
+Games* list, never top-level, and the task is completed when the item ships. Do
+both in the same session when the TickTick connector is reachable. When it is
+not, say so in the hand-off so Kevin can do it, and never report a task as
+updated that was not. TickTick is a view; this file wins any disagreement.
+
 
 ## To Do (nutrition) ##
 
